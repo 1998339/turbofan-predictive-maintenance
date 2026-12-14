@@ -1,0 +1,12 @@
+cat << 'EOF' > .gitignore
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+data/raw/*.txt
+data/processed/
+models/*.joblib
+.DS_Store
+Thumbs.db
+EOF
